@@ -1,0 +1,90 @@
+.dropzone {
+  border: 1px solid var(--card-border);
+  border-radius: 8px;
+  padding: 1rem 1.5rem;
+  background: rgba(13, 28, 36, 0.8);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.dropzone:hover:not(.disabled) {
+  border-color: var(--primary);
+  background: rgba(69, 242, 237, 0.05);
+  box-shadow: 0 4px 15px rgba(69, 242, 237, 0.1);
+}
+
+.dropzone.active {
+  border-color: var(--primary);
+  background: rgba(69, 242, 237, 0.1);
+  transform: scale(1.01);
+}
+
+.disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.input {
+  display: none;
+}
+
+.content {
+  width: 100%;
+}
+
+.uploadPrompt {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.icon {
+  color: var(--primary);
+}
+
+.text {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--foreground);
+  letter-spacing: 0.5px;
+}
+
+.subtext {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-left: auto;
+}
+
+.fileSelected {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  width: 100%;
+}
+
+.iconSuccess {
+  color: var(--success);
+}
+
+.fileName {
+  font-weight: 600;
+  font-size: 1rem;
+  color: var(--foreground);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 60%;
+}
+
+.fileSize {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-left: auto;
+}
